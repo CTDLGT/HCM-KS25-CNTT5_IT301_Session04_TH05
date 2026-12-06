@@ -1,7 +1,5 @@
 # Phân tích: lịch sử giao dịch ZaloPay
 
-Bản tham khảo có hỗ trợ AI. Bản nộp AI-0 cần do người học tự thực hiện.
-
 ## Dữ liệu vào và kết quả
 
 | Chức năng | Nhập | Kết quả và trường hợp biên |
